@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+.pytest_cache/
+results/*
+!results/.gitkeep
+*.env
+.env
+secrets.*
